@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paper Designer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="title-wrap">
+            <h1>PAPER DESIGNER</h1>
+            <p class="subtitle">YOU WANTED, I MADE IT FOR YOU</p>
+        </div>
+    </header>
+
+
+    <!-- MAIN APPLICATION -->
+    <div class="app">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- A4 -->
+            <div
+                class="paper-option a4-option"
+                draggable="true"
+                data-type="a4"
+            >
+                <div class="preview a4-preview"></div>
+
+                <span>A4</span>
+            </div>
+
+
+            <!-- A4 / 4 -->
+            <div
+                class="paper-option quarter-option"
+                draggable="true"
+                data-type="quarter"
+            >
+                <div class="preview quarter-preview"></div>
+
+                <span>A4 / 4</span>
+            </div>
+
+
+            <!-- CONTROLS -->
+            <div id="controls" class="controls hidden">
+
+                <h2>Selected Paper</h2>
+
+                <label>
+                    <span>Size</span>
+                    <span id="sizeValue">100%</span>
+                </label>
+
+                <input
+                    type="range"
+                    id="sizeSlider"
+                    min="30"
+                    max="200"
+                    value="100"
+                >
+
+                <button id="rotateBtn">
+                    ↻ Rotate
+                </button>
+
+                <button id="duplicateBtn">
+                    ⧉ Duplicate
+                </button>
+
+                <button id="deleteBtn" class="delete-btn">
+                    🗑 Delete
+                </button>
+
+                <button id="clearAllBtn" class="delete-btn">
+                    ✖ Clear All
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- WHITE CANVAS AREA -->
+        <main class="workspace">
+
+            <div id="canvas"></div>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
